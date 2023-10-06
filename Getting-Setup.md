@@ -1,3 +1,5 @@
+# Setting up workspace
+
 1. Have Go, Yarn installed
 2. Run “yarn install” in the gik-dashboard to generate node_modules
     - At this point you can run “yarn start” and the webpage will be generated
