@@ -1,0 +1,1 @@
+This is the documentation for the inventory management system being developed for Gifts in Kind.
