@@ -37,7 +37,7 @@ The conversion of the Excel spreadsheet into an equivalent web-based solution.
         - [X] Clients & Donors
         - [x] Admin
         - [x] Logs
-    - [ ] Implement CRUD method functionality to each page
+    - [X] Implement CRUD method functionality to each page
         - [x] Items & Locations
         - [X] Transactions
         - [X] Clients & Donors
