@@ -13,34 +13,34 @@ The conversion of the Excel spreadsheet into an equivalent web-based solution.
 - [x] Create a database
     - [x] Create the schema of entities
     - [x] Design the relationships
-- [ ] Create an API
+- [X] Create an API
     - [x] Create the router
     - [x] Connect with the database
     - [x] Manage authentication
-    - [ ] Create CRUD functions for each of the entities
+    - [X] Create CRUD functions for each of the entities
         - [x] Items
         - [x] Locations
         - [x] Clients
         - [x] Orders
-        - [ ] Donors
-        - [ ] Donations
+        - [X] Donors
+        - [X] Donations
     - [x] Manage locations (addition and removal of items to locations)
-    - [ ] Manage transaction items (addition and removal of items to transactions)
+    - [X] Manage transaction items (addition and removal of items to transactions)
     - [x] Create logs
 - [x] Create a front-end
     - [x] Create login & registration pages
     - [x] Implement a sidebar
     - [x] Connect front-end to API
-    - [ ] Create pages for each entity
+    - [X] Create pages for each entity
         - [x] Items & Locations
-        - [ ] Transactions
-        - [ ] Clients & Donors
+        - [X] Transactions
+        - [X] Clients & Donors
         - [x] Admin
         - [x] Logs
     - [ ] Implement CRUD method functionality to each page
         - [x] Items & Locations
-        - [ ] Transactions
-        - [ ] Clients & Donors
+        - [X] Transactions
+        - [X] Clients & Donors
         - [x] Admin
         - [x] Logs
 
