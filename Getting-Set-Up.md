@@ -48,3 +48,15 @@ Note: due to how we are using it, the fetch command in the front-end requires us
 4. Create a .env file based on the .env.example file in _gik-dashboard_. This allows us to link the front-end to the back-end.
 
 With that final step it actually works, we can run both the back-end and the front-end and login and go forward.
+
+## Software
+
+We use Visual Studio Code.
+
+In Visual Studio Code we use these extensions:
+- Go
+- SQLite Viewer
+
+You can add any additional extensions which help.
+
+For testing HTTP requests, there are several different applications which do this and you are free to choose. We currently use Insomnia but it isn't necessary to stick to it.
