@@ -60,3 +60,13 @@ In Visual Studio Code we use these extensions:
 You can add any additional extensions which help.
 
 For testing HTTP requests, there are several different applications which do this and you are free to choose. We currently use Insomnia but it isn't necessary to stick to it.
+
+## Example of a simple feature (listing items open opening the Items tab)
+
+1. In the gik-dashboard Items.tsx, fetchItems function calls the API
+2. This call goes to the gik-api, to the router.go file. This code directs the request to the ListItem function in the items.go file
+3. Before it goes through, the request first goes to the AuthMiddleware and the AdvancedLoggingMiddleware which check if the user is signed in and then creates an advanced log.
+4. The request then goes through to ListItem function. The function takes queries for page, name and sku which assist in filtering the requests. If nothing is given, page will default to 1 and it will return a list of items with zero filtering.
+5. The file requests through a query to the database for all items where the name matches and the SKU matches. It then returns a given subset of it based on the page chosen (done by offsetting and limiting the number returned).
+6. The function directly returns the data in the form of a JSON.
+7. The Items.tsx file adds these files to a variable. Each one of these allows us to create an ItemRow which are a part of the table that we create.
