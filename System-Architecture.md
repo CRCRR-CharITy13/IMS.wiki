@@ -40,7 +40,7 @@
 
 **Example**
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/9eb3dbfa-87cc-47c2-97ff-87be7be4f039)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d78ad5c6-639c-4668-abfb-6d31eca1b6e8)
 
 ## Manual Testing
 **API client**: Insomnia (https://github.com/Kong/insomnia)
@@ -68,4 +68,5 @@ Set parameter "remember=true"
 Details: IMS\gik-api\test\routers\items\items_test.go
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/005514dd-0412-4ff4-bd46-2544f180bbfb)
+
 
