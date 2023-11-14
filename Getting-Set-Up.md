@@ -70,3 +70,5 @@ For testing HTTP requests, there are several different applications which do thi
 5. The file requests through a query to the database for all items where the name matches and the SKU matches. It then returns a given subset of it based on the page chosen (done by offsetting and limiting the number returned).
 6. The function directly returns the data in the form of a JSON.
 7. The Items.tsx file adds these files to a variable. Each one of these allows us to create an ItemRow which are a part of the table that we create.
+
+Additional relevant files are the Sidebar.tsx to get to the page, Dashboard.tsx which displays it and App.tsx which set it all up. In the back-end we use the connect.go file to create the dashboard and env.go as well as main.go.
