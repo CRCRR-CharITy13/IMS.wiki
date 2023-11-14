@@ -30,6 +30,13 @@
 **Example**
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb69516c-3117-4e63-b624-260fcaa12820)
 
+## Front-End
+* Implementation file: IMS/gik-dashboard/src/inventory/Items.tsx
+    * Function: CreateItemModal
+    * Function: ItemManager
+* Management file: IMS/gik-dashboard/src/Inventory.tsx
 
+**Example**
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d26022ad-ef88-4a37-8cec-c72d0ef4ff67)
 
 ## Testing
