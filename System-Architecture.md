@@ -40,7 +40,7 @@
 
 **Example**
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d26022ad-ef88-4a37-8cec-c72d0ef4ff67)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/9eb3dbfa-87cc-47c2-97ff-87be7be4f039)
 
 ## Manual Testing
 **API client**: Insomnia (https://github.com/Kong/insomnia)
@@ -61,7 +61,7 @@ Set parameter "remember=true"
 
 ### Test "Add Item" API
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb69516c-3117-4e63-b624-260fcaa12820)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/aa4f7552-8741-49ab-8e59-092e5bd9daa6)
 
 ## Automatics Integration testing
 
