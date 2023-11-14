@@ -40,7 +40,7 @@
 
 **Example**
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d78ad5c6-639c-4668-abfb-6d31eca1b6e8)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/1b47c380-1c5e-4b61-b936-3cd3b2e69cfc)
 
 ## Manual Testing
 **API client**: Insomnia (https://github.com/Kong/insomnia)
