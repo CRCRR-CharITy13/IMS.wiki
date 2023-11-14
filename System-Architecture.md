@@ -39,4 +39,17 @@
 **Example**
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d26022ad-ef88-4a37-8cec-c72d0ef4ff67)
 
-## Testing
+## Manual Testing
+**API client**: Insomnia (https://github.com/Kong/insomnia)
+**Required**: Authentication
+_**Step-1 Prelogin:**_
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/5e7982f6-8742-40a1-9a81-90e00e30b1d3)
+
+_**Step-2 Login:**_
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/5eb3effd-16cd-4fb0-8434-2ebf5d686f83)
+
+Set parameter "remember=true"
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/6988cd44-e9c3-496c-9c36-c50d02a001a9)
+
+
+
