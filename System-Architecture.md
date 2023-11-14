@@ -28,7 +28,9 @@
 * API call example: http://127.0.0.1:3001/items/add
 
 **Example**
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb69516c-3117-4e63-b624-260fcaa12820)
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/80b49d18-524b-4952-9fc1-811d73c4d5e6)
+
 
 ## Front-End
 * Implementation file: IMS/gik-dashboard/src/inventory/Items.tsx
@@ -38,7 +40,7 @@
 
 **Example**
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/058e693d-dbbc-4f16-a107-cf097f536847)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d26022ad-ef88-4a37-8cec-c72d0ef4ff67)
 
 ## Manual Testing
 **API client**: Insomnia (https://github.com/Kong/insomnia)
@@ -54,10 +56,16 @@ _**Step-2 Login:**_
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/5eb3effd-16cd-4fb0-8434-2ebf5d686f83)
 
 Set parameter "remember=true"
+
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/6988cd44-e9c3-496c-9c36-c50d02a001a9)
 
-Test "Add Item" API
+### Test "Add Item" API
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d26022ad-ef88-4a37-8cec-c72d0ef4ff67)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb69516c-3117-4e63-b624-260fcaa12820)
 
+## Automatics Integration testing
+
+Details: IMS\gik-api\test\routers\items\items_test.go
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/005514dd-0412-4ff4-bd46-2544f180bbfb)
 
