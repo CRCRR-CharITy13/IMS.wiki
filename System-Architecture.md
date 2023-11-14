@@ -21,7 +21,7 @@
     * name
     * size
     * price
-    * total_stock
+    * quantity
 * Output
     * Success : 200 OK
     * Unsuccess: error code
@@ -29,7 +29,7 @@
 
 **Example**
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/80b49d18-524b-4952-9fc1-811d73c4d5e6)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/40117e45-c854-4883-bcbb-d798d20a2868)
 
 
 ## Front-End
