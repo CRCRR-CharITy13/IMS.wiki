@@ -18,9 +18,9 @@ https://www.dbvis.com/
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/af7b00a0-0471-4dce-9be9-0500700263f0)
 
-# DBeaver
-## Connect to the database
+# DB Browser for SQLite
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/124708d7-8daa-458d-97f0-b8051511a381)
+https://sqlitebrowser.org/
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/ec153a22-395a-46d7-a435-89379b67a014)
 
