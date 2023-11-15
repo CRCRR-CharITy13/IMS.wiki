@@ -1,6 +1,6 @@
 # Goals
 [To be updated]
-# User Stories?
+# User Stories
 [To be updated]
 
 # System Design
