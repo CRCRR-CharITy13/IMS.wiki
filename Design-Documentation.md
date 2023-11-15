@@ -5,6 +5,7 @@
 
 # System Design
 1. [[General Architecture]]
+1. [[Item Management System]]
 1. [[Database]]
 
 
