@@ -78,14 +78,16 @@ Examine the `CreateDonorModal `function
 
 ### 2.2.2 Retrieve the list of Donors
 
-Examine these two fucntions
+Examine these two functions
 
 * `DonorComponent`
 * The local `fetchDonors ` function, within the `DonorManager ` function
 
 
 ### 2.2.3 Update a Donor
-Examine the `CreateDonorModal ` function
+Examine these two functions
+* UpdateDonorModal
+* The local `doUpdate ` function, within the `DonorComponent ` function
 
 
 ### 2.2.4 Delete a Donor
