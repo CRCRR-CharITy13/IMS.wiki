@@ -14,6 +14,10 @@ git checkout donor-crud-practice
 Verify if it is the correct branch
  ```
 git branch
+```
+
+The result should be as follows, with the * symbol indicates that we are in the donor-crud-practice branch
+```
 * donor-crud-practice
 main
 ```
