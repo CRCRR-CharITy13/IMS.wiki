@@ -70,7 +70,7 @@ git checkout donor-crud-practice-16Nov2023
 ```
 
 
-### Posibility-2 Go back to the original of your branch, in this case all the works you have done will not be save
+### Posibility-2 Go back to the original of your branch, in this case all the works you have done will not be saved
 ```
 git reset --hard HEAD  
 ```
