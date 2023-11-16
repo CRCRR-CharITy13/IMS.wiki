@@ -1,7 +1,9 @@
 # Get the practice branch
 Update the current git
 
-`git pull`
+```
+git pull
+```
 
 Switch to the **donor-crud-practice** branch
 
