@@ -37,10 +37,16 @@ git checkout my-donor-crud-practice
 Verify if it is the correct **test** branch
  ```
 git branch
+```
+
+The result should be as follows, with the * symbol indicates that we are in the **my-donor-crud-practice** branch
+
+```
 * my-donor-crud-practice
 donor-crud-practice
 main
 ```
+
 **Now, you are free to modify the _my-donor-crud-practice branch_.**
 
 # 2. Examine the back-end code
