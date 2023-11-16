@@ -59,6 +59,38 @@ Examine the `donorInfo` struct and the `UpdateDonor ` function
 ### 2.2.4 Delete a Donor
 Examine the `DeleteDonor ` function
 
+
+# 3. Examine the front-end code
+
+**_Implementation file:_** IMS/gik-dashboard/src/components/dashboard/Donors.tsx
+
+## 3.1 Starting point to examine the code:
+
+function: `DonorManager`
+
+```typescript
+export const DonorManager = () => { ... }
+```
+## 3.2 Front-end implementations of each CRUD operations
+
+### 3.2.1 Create a Donor
+Examine the `CreateDonorModal `function
+
+### 2.2.2 Retrieve the list of Donors
+
+Examine these two fucntions
+
+* `DonorComponent`
+* The local `fetchDonors ` function, within the `DonorManager ` function
+
+
+### 2.2.3 Update a Donor
+Examine the `CreateDonorModal ` function
+
+
+### 2.2.4 Delete a Donor
+Examine the local `doDelete`function, within the `DonorComponent ` function
+
 # API Description
 ## 1. Introduction
 The API provides CRUD operations for managing the donors of the inventory management system. Developers can use these endpoints to create, retrieve, update, and delete donor information.
