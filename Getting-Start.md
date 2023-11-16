@@ -93,5 +93,7 @@ Examine these two functions
 ### 2.2.4 Delete a Donor
 Examine the local `doDelete`function, within the `DonorComponent ` function
 
+## The front-end interface
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/fd03b7e5-7371-4fda-8739-44dbefb6989b)
 
