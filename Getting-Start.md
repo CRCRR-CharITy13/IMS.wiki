@@ -15,5 +15,3 @@ git branch
 * donor-crud-practice
 main
 ```
-
-PS C:\Users\RRCRC 8\Documents\working\IMS> 
