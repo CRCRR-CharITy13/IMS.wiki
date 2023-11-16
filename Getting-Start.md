@@ -46,6 +46,19 @@ The base URL for these 4 CRUD API requests is:
    * Error (400 Invalid field): { "error": "Invalid field." }
    * Error (500 Unable to create donor) : { "error" : "Unable to create donor"}
 
+### 4.3 Update Donor
+* Endpoint: PATCH /donor/{id}
+* Request:
+    * URL Parameter: {id} (number, required): The ID of the donor to update.
+    * name (string, optional): The updated name of the product.
+    * price (number, optional): The updated price of the product.
+    * description (string, optional): The updated description of the product.
+* Response:
+    * Success (200 OK): { data: json{updated name, updated phone, updated email, updated address} }
+    * Error (400 Invalid donor): { "error": "Invalid donor" }
+    * Error (400 Invalid fields): { "error": "Invalid fields" }
+    * Error (500 Unable to update donor): { "error": "Unable to update donor" }
+
 ## 5. Error Handling
 The API returns appropriate HTTP status codes and error messages in case of invalid requests or server errors.
 
