@@ -1,4 +1,4 @@
-# Get the practice branch
+# 1. Get the practice branch
 Update the current git
 
 ```
@@ -17,7 +17,49 @@ git branch
 * donor-crud-practice
 main
 ```
-# APIs
+
+# 2. Examine the back-end code
+
+This part guide you through the back-end and the front-end code
+
+
+## 2.1 The server router
+
+_**Implementation file**_: IMS/gik-api/src/routers/router.go
+
+Corresponding code snipet:
+
+```golang
+// Set up donor router
+donorsApi := r.Group("/donor")
+{
+	donorsApi.Use(middleware.AuthMiddleware())
+	donorsApi.Use(middleware.AdvancedLoggingMiddleware())
+	donorsApi.GET("/list", donor.ListDonor)
+	donorsApi.PUT("/add", donor.AddDonor)
+	donorsApi.DELETE("/delete", donor.DeleteDonor)
+	donorsApi.PATCH("/update", donor.UpdateDonor)
+}
+```
+## 2.2 The APIs implementation
+
+_**Implementation file**_: IMS/gik-api/src/routers/donor/donor.go
+
+### 2.2.1 Create a Donor
+Examine the `donorInfo` struct and the `AddDonor ` function
+
+### 2.2.2 Retrieve the list of Donors
+Examine the `ListDonorResponse` struct and the `ListDonor` function
+
+
+### 2.2.3 Update a Donor
+Examine the `donorInfo` struct and the `UpdateDonor ` function
+
+
+### 2.2.4 Delete a Donor
+Examine the `DeleteDonor ` function
+
+# API Description
 ## 1. Introduction
 The API provides CRUD operations for managing the donors of the inventory management system. Developers can use these endpoints to create, retrieve, update, and delete donor information.
 
@@ -80,7 +122,4 @@ The base URL for these 4 CRUD API requests is:
     * Success (200 Donor deleted): {"message" : "Donor deleted."}
     * Error (400 Invalid Donor): { "error": "Invalid donor." }
     * Error (500 Unable to delete donor): { "error": "Unable to delete donor." }
-
-## 5. Error Handling
-The API returns appropriate HTTP status codes and error messages in case of invalid requests or server errors.
 
