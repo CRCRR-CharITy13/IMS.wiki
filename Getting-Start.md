@@ -18,6 +18,27 @@ git branch
 main
 ```
 
+Make the new test branch from the **_donor-crud-practice branch_**
+
+```
+git branch my-donor-crud-practice
+```
+
+Switch to this branch
+
+```
+git checkout my-donor-crud-practice
+```
+
+Verify if it is the correct **test** branch
+ ```
+git branch
+* my-donor-crud-practice
+donor-crud-practice
+main
+```
+**Now, you are free to modify the _my-donor-crud-practice branch_.**
+
 # 2. Examine the back-end code
 
 This part guide you through the back-end and the front-end code
