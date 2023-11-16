@@ -46,6 +46,18 @@ The base URL for these 4 CRUD API requests is:
    * Error (400 Invalid field): { "error": "Invalid field." }
    * Error (500 Unable to create donor) : { "error" : "Unable to create donor"}
 
+### 4.2 Retrieve Donor
+* Endpoint: GET /donor/list/{name}{phone}{email}{address}
+* Request:
+    * URL Parameter: 
+        * {name} (string, optional): approximate donor name (for example: "art" can be used to list donor names likes "Xalmart, Yalmart, Zalmart, etc.)
+        * {phone} (string, optional): approximate donor telephone number (for example: "647-001" can be used to list donor names likes 647-001-123, 647-001-321, etc.)
+        * {email} (string, optional): approximate donor email address (for example: "gmail.com" can be used to list donor names likes "Xalmart@gmail.com, Yalmart@gmail.com, Zalmart@gmail.com, etc.)
+        * {address} (string, optional): approximate donor name (for example: "street" can be used to list donor names likes "111 Xala street, 11 Yala street, 1 Zala street, etc.)
+* Response:
+    * Success (200 OK): { "message" : "Donor data retried", data: list of the donors, with 4 corresponding field, in the json format }
+    * Error (500 Unable to retrieve donors): { "error": "Unable to retrieve donors." }
+
 ### 4.3 Update Donor
 * Endpoint: PATCH /donor/{id}
 * Request:
@@ -58,6 +70,16 @@ The base URL for these 4 CRUD API requests is:
     * Error (400 Invalid donor): { "error": "Invalid donor" }
     * Error (400 Invalid fields): { "error": "Invalid fields" }
     * Error (500 Unable to update donor): { "error": "Unable to update donor" }
+
+
+### 4.4 Delete Donor
+* Endpoint: DELETE /donor/{id}
+* Request:
+    * URL Parameter: {id} (number, required): The ID of the donor to delete.
+* Response:
+    * Success (200 Donor deleted): {"message" : "Donor deleted."}
+    * Error (400 Invalid Donor): { "error": "Invalid donor." }
+    * Error (500 Unable to delete donor): { "error": "Unable to delete donor." }
 
 ## 5. Error Handling
 The API returns appropriate HTTP status codes and error messages in case of invalid requests or server errors.
