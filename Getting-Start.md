@@ -1,4 +1,4 @@
-# Get the branch
+# Get the practice branch
 Update the current git
 
 `git pull`
