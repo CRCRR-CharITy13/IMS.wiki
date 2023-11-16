@@ -133,7 +133,7 @@ The base URL for these 4 CRUD API requests is:
     * Error (500 Unable to retrieve donors): { "error": "Unable to retrieve donors." }
 
 ### 4.3 Update Donor
-* Endpoint: PATCH /donor/{id}
+* Endpoint: PATCH /donor/update/{id}
 * Request:
     * URL Parameter: {id} (number, required): The ID of the donor to update.
     * name (string, optional): The updated name of the product.
@@ -147,7 +147,7 @@ The base URL for these 4 CRUD API requests is:
 
 
 ### 4.4 Delete Donor
-* Endpoint: DELETE /donor/{id}
+* Endpoint: DELETE /donor/delete/{id}
 * Request:
     * URL Parameter: {id} (number, required): The ID of the donor to delete.
 * Response:
