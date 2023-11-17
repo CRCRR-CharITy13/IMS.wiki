@@ -49,9 +49,9 @@ main
 
 **Now, you are free to modify the _my-donor-crud-practice_** branch.
 
-In case that there are a lot of errors and you want to go back to the original version, there are two possibilities:
+In case that there are a lot of errors and you want to go back to the original version, there are two solutions:
 
-### Posibility-1: Create a new branch from the original donor-crud-practice, in this case, all the works you have done are saved in the **_my-donor-crud-practice_** branch
+### Solution-1: Create a new branch from the original donor-crud-practice, in this case, all the works you have done are saved in the **_my-donor-crud-practice_** branch
 
 Return to the donor-crud-practice branch
  ```
@@ -69,8 +69,7 @@ Switch to this branch
 git checkout donor-crud-practice-16Nov2023
 ```
 
-
-### Posibility-2 Go back to the original of your branch, in this case all the works you have done will not be saved
+### Solution-2 Go back to the original of your branch, in this case all the works you have done will not be saved
 ```
 git reset --hard HEAD  
 ```
