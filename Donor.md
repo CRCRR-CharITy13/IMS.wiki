@@ -84,9 +84,9 @@ export const DonorManager = () => { ... }
 _**The corresponding interface**_
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/fd03b7e5-7371-4fda-8739-44dbefb6989b)
 
-## 3.2 Front-end implementations of each CRUD operations
+## 3.4 Front-end implementations of each CRUD operations
 
-### 3.2.1 Create a Donor
+#### 3.4.1 Create a Donor
 * Main function: `CreateDonorModal `
 
 * Code snippet to invoke the `Create Donor` API
@@ -109,7 +109,7 @@ const response = await fetch(
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/1327bb79-f02b-4e22-ab0e-9823c93c9eee)
 
 
-### 3.2.2 Retrieve the list of Donors
+#### 3.4.2 Retrieve the list of Donors
 
 * Corresponding functions
 
@@ -131,14 +131,54 @@ const response = await fetch(
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/70c40b4f-1fc5-41d1-a460-538a4f169ba0)
 
-### 3.2.3 Update a Donor
-Examine these two functions
-* UpdateDonorModal
-* The local `doUpdate ` function, within the `DonorComponent ` function
+#### 3.4.3 Update a Donor
 
+* Corresponding functions
 
-### 3.2.4 Delete a Donor
+    * UpdateDonorModal
+    * The local `doUpdate ` function, within the `DonorComponent ` function
+
+* Code snippet to invoke the `Update Donor` API
+
+```Typescript
+const response = await fetch(
+            `${process.env.REACT_APP_API_URL}/donor/update?id=${donor.ID}`,
+            {
+                credentials: "include",
+                method: "PATCH",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                    name,
+                    phone,
+                    email,
+                    address,
+                }),
+            }
+        );
+``` 
+
+* Default interface for updating a donor
+_***Note: currently, the dialog does not display the exiting value, the user can left the field blank to use the existing value.**_
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3e276db1-917c-4752-9ae3-e99a3428dbd5)
+
+#### 3.4.4 Delete a Donor
 Examine the local `doDelete`function, within the `DonorComponent ` function
 
-## The front-end interface
+
+```Typescript
+const response = await fetch(
+            `${process.env.REACT_APP_API_URL}/donor/delete?id=${donor.ID}`,
+            {
+                method: "DELETE",
+                credentials: "include",
+            }
+        );
+```
+
+* Default interface for deleting a donor
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/f78a2da0-7ba1-46a5-99ff-a583240b49f0)
 
