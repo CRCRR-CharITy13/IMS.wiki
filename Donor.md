@@ -91,7 +91,7 @@ _**The corresponding interface**_
 
 * Code snippet to invoke the `Create Donor` API
 
-```
+```Typescript
 const response = await fetch(
             `${process.env.REACT_APP_API_URL}/donor/add`,
             {
