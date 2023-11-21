@@ -133,7 +133,7 @@ export const DonorManager = () => { ... }
 ### 3.2.1 Create a Donor
 Examine the `CreateDonorModal `function
 
-### 2.2.2 Retrieve the list of Donors
+### 3.2.2 Retrieve the list of Donors
 
 Examine these two functions
 
@@ -141,13 +141,13 @@ Examine these two functions
 * The local `fetchDonors ` function, within the `DonorManager ` function
 
 
-### 2.2.3 Update a Donor
+### 3.2.3 Update a Donor
 Examine these two functions
 * UpdateDonorModal
 * The local `doUpdate ` function, within the `DonorComponent ` function
 
 
-### 2.2.4 Delete a Donor
+### 3.2.4 Delete a Donor
 Examine the local `doDelete`function, within the `DonorComponent ` function
 
 ## The front-end interface
