@@ -15,6 +15,8 @@ _***Note:**_
 * Fill the `verificationJWT` field with the data provided from the Prelogin step
 * For the query parameter, set `remember=true`
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/10bb0da6-1361-4baf-948f-a6e8ab5c727c)
+
 # 3. Example
 
 Use the Update Donor APIs to update the Donor with ID=1
