@@ -111,11 +111,25 @@ const response = await fetch(
 
 ### 3.2.2 Retrieve the list of Donors
 
-Examine these two functions
+* Corresponding functions
 
-* `DonorComponent`
-* The local `fetchDonors ` function, within the `DonorManager ` function
+    * `DonorComponent`
+    * The local `fetchDonors ` function, within the `DonorManager ` function
 
+* Code snippet to invoke the `Retrieve Donor` API
+
+```Typescript
+const response = await fetch(
+            `${process.env.REACT_APP_API_URL}/donor/list?name=${nameQuery}&address=${addressQuery}&phone=${phoneQuery}&email=${emailQuery}&address=${addressQuery}`,
+            {
+                credentials: "include",
+            }
+        );
+``` 
+
+* Default interface for listing donor and the corresponding information
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/70c40b4f-1fc5-41d1-a460-538a4f169ba0)
 
 ### 3.2.3 Update a Donor
 Examine these two functions
