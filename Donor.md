@@ -1,20 +1,20 @@
-# API Description
-## 1. Introduction
+## 2. API Description
+### 2.1. Introduction
 The API provides CRUD operations for managing the donors of the inventory management system. Developers can use these endpoints to create, retrieve, update, and delete donor information.
 
-## 2. Authentication
+### 2.2 Authentication
 * If an user use the web-based front-end: login required
 * If an user use an API platform, such as Insomnia or Postman: prelogin and login required 
-## 3. Base URL
+### 2.3. Base URL
 The base URL for these 4 CRUD API requests is:
 
 `http://localhost:3001/donor/`
 
 **Note**: the hostname and port can be varied based on the configuration of the application 
 
-## 4. Supported Endpoints
+### 2.4. Supported Endpoints
 
-### 4.1 Create Donor
+#### 2.4.1 Create Donor
 
 * Endpoint: POST /donor/add
 * Request:
@@ -27,7 +27,7 @@ The base URL for these 4 CRUD API requests is:
    * Error (400 Invalid field): { "error": "Invalid field." }
    * Error (500 Unable to create donor) : { "error" : "Unable to create donor"}
 
-### 4.2 Retrieve Donor
+#### 2.4.2 Retrieve Donor
 * Endpoint: GET /donor/list/{name}{phone}{email}{address}
 * Request:
     * URL Parameter: 
@@ -39,7 +39,7 @@ The base URL for these 4 CRUD API requests is:
     * Success (200 OK): { "message" : "Donor data retried", data: list of the donors, with 4 corresponding field, in the json format }
     * Error (500 Unable to retrieve donors): { "error": "Unable to retrieve donors." }
 
-### 4.3 Update Donor
+#### 2.4.3 Update Donor
 * Endpoint: PATCH /donor/update/{id}
 * Request:
     * URL Parameter: {id} (number, required): The ID of the donor to update.
@@ -53,7 +53,7 @@ The base URL for these 4 CRUD API requests is:
     * Error (500 Unable to update donor): { "error": "Unable to update donor" }
 
 
-### 4.4 Delete Donor
+#### 2.4.4 Delete Donor
 * Endpoint: DELETE /donor/delete/{id}
 * Request:
     * URL Parameter: {id} (number, required): The ID of the donor to delete.
