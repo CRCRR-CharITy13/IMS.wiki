@@ -1,5 +1,7 @@
 # 1. Architecture
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/583c959f-07df-4456-8ecc-a89d8eb77b9e)
+
 ## 2. API Description
 
 ### 2.1. Introduction
