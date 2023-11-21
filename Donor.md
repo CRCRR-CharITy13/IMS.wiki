@@ -1,4 +1,7 @@
+# 1. Architecture
+
 ## 2. API Description
+
 ### 2.1. Introduction
 The API provides CRUD operations for managing the donors of the inventory management system. Developers can use these endpoints to create, retrieve, update, and delete donor information.
 
@@ -52,7 +55,6 @@ The base URL for these 4 CRUD API requests is:
     * Error (400 Invalid fields): { "error": "Invalid fields" }
     * Error (500 Unable to update donor): { "error": "Unable to update donor" }
 
-
 #### 2.4.4 Delete Donor
 * Endpoint: DELETE /donor/delete/{id}
 * Request:
@@ -61,3 +63,68 @@ The base URL for these 4 CRUD API requests is:
     * Success (200 Donor deleted): {"message" : "Donor deleted."}
     * Error (400 Invalid Donor): { "error": "Invalid donor." }
     * Error (500 Unable to delete donor): { "error": "Unable to delete donor." }
+
+## 3. Front-end Implementation
+
+### 3.1. Introduction
+The Front-end utilizes the ReactJS framework to invoke the APIs for managing the donors of the inventory management system. End users can use create, retrieve, update, and delete donor by the front-end
+
+### 3.3 Implementation file:
+
+IMS/gik-dashboard/src/components/dashboard/Donors.tsx
+
+### 3.3 Starting point to examine the code:
+
+function: `DonorManager`
+
+```typescript
+export const DonorManager = () => { ... }
+```
+
+_**The corresponding interface**_
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/fd03b7e5-7371-4fda-8739-44dbefb6989b)
+
+## 3.2 Front-end implementations of each CRUD operations
+
+### 3.2.1 Create a Donor
+* Main function: `CreateDonorModal `
+
+* Code snippet to invoke the `Create Donor` API
+
+```
+const response = await fetch(
+            `${process.env.REACT_APP_API_URL}/donor/add`,
+            {
+                method: "PUT",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                credentials: "include",
+                body: JSON.stringify(form.values),
+            }
+        );
+``` 
+* The modal dialog for creating a new donor
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/1327bb79-f02b-4e22-ab0e-9823c93c9eee)
+
+
+### 3.2.2 Retrieve the list of Donors
+
+Examine these two functions
+
+* `DonorComponent`
+* The local `fetchDonors ` function, within the `DonorManager ` function
+
+
+### 3.2.3 Update a Donor
+Examine these two functions
+* UpdateDonorModal
+* The local `doUpdate ` function, within the `DonorComponent ` function
+
+
+### 3.2.4 Delete a Donor
+Examine the local `doDelete`function, within the `DonorComponent ` function
+
+## The front-end interface
+
