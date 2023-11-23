@@ -16,7 +16,8 @@ https://nodejs.org/en/download/
 
 ## Clone the code repository at Github
 
-`git clone https://github.com/CRCRR-CharITy13/IMS`
+## Configure and Run the back-end part
+<to be updated>
 
-
-
+## Configure and Run the front-end part
+<to be updated>
