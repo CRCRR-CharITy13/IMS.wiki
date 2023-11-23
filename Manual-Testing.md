@@ -32,6 +32,7 @@ Use the Update Donor APIs to update the Donor with ID=1
 * The updated information is specified as JSON fields in the body
 
 _**Ref:**_ See the APIs description for Donors in the following page:
+https://github.com/CRCRR-CharITy13/IMS/wiki/Donors#2-api-description
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e2370860-3346-4b49-a11b-fcf6d4f7cfbd)
 
