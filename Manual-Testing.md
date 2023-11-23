@@ -3,7 +3,7 @@ We use Postman, an API platform for building and using APIs
 
 https://www.postman.com/
 
-***Note:** For simplification, we download and install Postman Desktop App, and use the lightweight API client, without the need of creating free account 
+***Note:** For simplification, we download and install **Postman Desktop App**, and use the lightweight API client, without the need of creating **a free account**
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d0693192-27e3-4d03-93d8-1b9fed7979c0)
 
