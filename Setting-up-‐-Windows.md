@@ -12,7 +12,11 @@ https://go.dev/doc/install
 ## Install Nodejs
 https://nodejs.org/en/download/
 
+# Get the source code and configuration
 
+## Clone the code repository at Github
+
+`git clone https://github.com/CRCRR-CharITy13/IMS`
 
 
 
