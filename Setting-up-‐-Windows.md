@@ -18,16 +18,22 @@ https://nodejs.org/en/download/
 
 ## Configure and Run the back-end part
 
+### Change to the back-end folder
+
 * Move to the IMS/gik-api folder
 * Change the corresponding HOST field in the IMS/gik-api/.env file
 * Type "`cmd`" in the "_**search box**_" at the left-down corner of the window to launch the terminal prompt
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e0a0123e-420d-41e8-8bd8-5ddc9e4f0dba)
 
+
 * Do the following commands
 
 ```
 cd working\IMS\gik-api
+```
+### Launch the back-end part
+```
 go run main.go
 ```
 
