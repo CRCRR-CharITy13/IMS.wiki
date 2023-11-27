@@ -109,10 +109,21 @@ C:\Users\CRCRR YP 3\working\IMS\gik-api>go run main.go
 cgo: C compiler "gcc" not found: exec: "gcc": executable file not found in %PATH%
 ```
 
-
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e75f3400-f1ec-4671-82a2-02c0d63ff01f)
 
+
+* Ref: https://www.linkedin.com/pulse/installing-gcc-compiler-windows-run-c-program-gitbash-david-michael/
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/510dd11e-361e-458b-a20d-08a9bea53ad5)
+
+
+
+
 *Note: at the first time, the initialization time would be quite long as it needs to download the packages
+
+
+
+
 
 ## Configure and Run the front-end part
 
