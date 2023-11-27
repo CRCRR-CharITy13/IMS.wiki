@@ -51,3 +51,4 @@ npm start
 
 The terminal should be as follows:
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c)
