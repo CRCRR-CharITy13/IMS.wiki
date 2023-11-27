@@ -35,9 +35,12 @@ go run main.go
 
 *Note: at the first time, the initialization time would be quite long as it needs to download the packages
 
-
-
-
-
 ## Configure and Run the front-end part
-<to be updated>
+
+Open another command prompt, type the following commands
+
+```
+cd working\IMS\gik-dashboard
+npm install --force
+npm audit fix --force
+```
