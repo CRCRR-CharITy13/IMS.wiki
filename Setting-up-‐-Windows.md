@@ -86,6 +86,11 @@ set PKG_CONFIG=pkg-config
 set GOGCCFLAGS=-m64 -fno-caret-diagnostics -Qunused-arguments -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=C:\Users\CRCRRY~1\AppData\Local\Temp\go-build2307931162=/tmp/go-build -gno-record-gcc-switches
 ```
 
+Set the `CGO_ENABLED` to 1 by typing the following command
+
+```
+set CGO_ENABLED=1
+```
 
 ### Launch the back-end part
 ```
