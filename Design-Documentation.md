@@ -1,8 +1,11 @@
 # Goals
-[To be updated]
+IMS is a web-based Inventory Management System for the Gifts in Kind Program (https://giftsinkindottawa.ca/).
+
+More details can be found in: [[Roadmap]]
+<!---
 # User Stories
 [To be updated]
-
+--->
 # System Design
 1. [[General Architecture]]
 1. [[Item Management System]]
