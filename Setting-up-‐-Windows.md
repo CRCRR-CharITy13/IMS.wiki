@@ -101,7 +101,7 @@ go run main.go
 
 ### Install and Configure the C compiler
 
-In case that it need to compile certain Go modules, for example: the GORM driver for SQLite
+In case that it need to compile certain Go modules, for example: the GORM driver for SQLite, and the C compiler has not installed on the machine yet, the following error message would appear
 
 ```
 C:\Users\CRCRR YP 3\working\IMS\gik-api>go run main.go
