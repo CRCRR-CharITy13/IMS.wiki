@@ -1,3 +1,8 @@
+This is the general introduction about the project with a general guide through all steps to setup the project.
+
+A detailed technical guide, to setup the project on a Windows computer, from the scratch can be found here:
+[[Setting up ‐ Windows]]
+
 # Understanding the project
 
 We have two parts to our project: the API and the front-end. The exact layout of files can be easily seen in the README file.
