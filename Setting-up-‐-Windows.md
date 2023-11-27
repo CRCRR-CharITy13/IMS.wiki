@@ -44,3 +44,10 @@ cd working\IMS\gik-dashboard
 npm install --force
 npm audit fix --force
 ```
+After installing all packages, type
+```
+npm start
+```
+
+The terminal should be as follows:
+
