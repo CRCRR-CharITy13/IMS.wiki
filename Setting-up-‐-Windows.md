@@ -118,13 +118,17 @@ https://www.linkedin.com/pulse/installing-gcc-compiler-windows-run-c-program-git
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/16c02b29-b6b1-4a94-8eaf-bae1a2138f70)
 
+### Open a command prompt and check if gcc is well installed
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3acbaf36-3008-42d9-9dda-8f0bc49f0f6a)
+
+### Launch the back-end part
+
+```
+go run main.go
+``` 
 
 *Note: at the first time, the initialization time would be quite long as it needs to download the packages
-
-
-
-
 
 ## Configure and Run the front-end part
 
