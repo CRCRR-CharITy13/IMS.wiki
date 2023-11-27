@@ -99,6 +99,17 @@ Run `go env` again, to check if `CGO_ENABLED=1`
 go run main.go
 ```
 
+### Install and Configure the C compiler
+
+In case that it need to compile certain Go modules, for example: the GORM driver for SQLite
+
+```
+C:\Users\CRCRR YP 3\working\IMS\gik-api>go run main.go
+# runtime/cgo
+cgo: C compiler "gcc" not found: exec: "gcc": executable file not found in %PATH%
+```
+
+
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e75f3400-f1ec-4671-82a2-02c0d63ff01f)
 
 *Note: at the first time, the initialization time would be quite long as it needs to download the packages
