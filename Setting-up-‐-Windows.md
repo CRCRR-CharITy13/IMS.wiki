@@ -32,6 +32,61 @@ https://nodejs.org/en/download/
 ```
 cd working\IMS\gik-api
 ```
+
+### Environment variables configuration for Go:
+
+In the command prompt, type 
+
+```
+go env
+```
+
+It will display the list of environment variables as follows:
+
+```C:\Users\CRCRR YP 3\working\IMS\gik-api>go env
+set GO111MODULE=
+set GOARCH=amd64
+set GOBIN=
+set GOCACHE=[depend on your computer]
+set GOENV=[depend on your computer]
+set GOEXE=.exe
+set GOEXPERIMENT=
+set GOFLAGS=
+set GOHOSTARCH=amd64
+set GOHOSTOS=windows
+set GOINSECURE=
+set GOMODCACHE=[depend on your computer]
+set GONOPROXY=
+set GONOSUMDB=
+set GOOS=windows
+set GOPATH= [depend on your computer]
+set GOPRIVATE=
+set GOPROXY=https://proxy.golang.org,direct
+set GOROOT=C:\Program Files\Go
+set GOSUMDB=sum.golang.org
+set GOTMPDIR=
+set GOTOOLCHAIN=auto
+set GOTOOLDIR=[depend on your computer]
+set GOVCS=
+set GOVERSION=go1.21.4
+set GCCGO=gccgo
+set GOAMD64=v1
+set AR=ar
+set CC=gcc
+set CXX=g++
+set CGO_ENABLED=0
+set GOMOD=[depend on your computer]
+set GOWORK=[depend on your computer]
+set CGO_CFLAGS=-O2 -g
+set CGO_CPPFLAGS=
+set CGO_CXXFLAGS=-O2 -g
+set CGO_FFLAGS=-O2 -g
+set CGO_LDFLAGS=-O2 -g
+set PKG_CONFIG=pkg-config
+set GOGCCFLAGS=-m64 -fno-caret-diagnostics -Qunused-arguments -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=C:\Users\CRCRRY~1\AppData\Local\Temp\go-build2307931162=/tmp/go-build -gno-record-gcc-switches
+```
+
+
 ### Launch the back-end part
 ```
 go run main.go
