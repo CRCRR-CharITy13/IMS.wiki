@@ -112,7 +112,9 @@ cgo: C compiler "gcc" not found: exec: "gcc": executable file not found in %PATH
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e75f3400-f1ec-4671-82a2-02c0d63ff01f)
 
 
-* Ref: https://www.linkedin.com/pulse/installing-gcc-compiler-windows-run-c-program-gitbash-david-michael/
+* Follow the steps in this documentation to install MinGW and add the compiler to the `PATH `system environment: 
+
+https://www.linkedin.com/pulse/installing-gcc-compiler-windows-run-c-program-gitbash-david-michael/
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/16c02b29-b6b1-4a94-8eaf-bae1a2138f70)
 
