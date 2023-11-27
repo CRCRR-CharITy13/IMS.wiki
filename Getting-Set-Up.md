@@ -1,8 +1,7 @@
 This is the general introduction about the project with a general guide through all steps to setup the project.
 
-A detailed technical guide, to setup the project on a Windows computer, from the scratch can be found here:
-
-[[Setting up ‐ Windows]]
+A detailed technical guide, to setup the project on a Windows computer, from the scratch can be found here: [[Setting up ‐ Windows]]
+A detailed design documentation can be found here: [[Design Documentation]]
 
 # Understanding the project
 
