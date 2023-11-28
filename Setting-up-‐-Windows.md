@@ -130,7 +130,7 @@ The terminal should be as follows:
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c)
 
-#3. Setup hostname and launch an application
+# 3. Setup hostname and launch an application
 
 * Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts, (it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission). Add the following line to the end of the file 
 
