@@ -132,8 +132,8 @@ The terminal should be as follows:
 
 ## Setup hostname and launch an application
 
-* Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts
-(it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission)
+* Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts, (it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission). Add the following line to the end of the file 
+
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/909cf586-d669-41c3-b4c0-f9ae6bcac2a4)
 
 * Open a web browser, connecting to the front-end by the following address:
