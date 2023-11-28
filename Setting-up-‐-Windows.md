@@ -86,9 +86,10 @@ set PKG_CONFIG=pkg-config
 set GOGCCFLAGS=-m64 -fno-caret-diagnostics -Qunused-arguments -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=C:\Users\CRCRRY~1\AppData\Local\Temp\go-build2307931162=/tmp/go-build -gno-record-gcc-switches
 ```
 
-If the current value of `CGO_ENABLED` is 0, set it to 1 by typing the following command
+If the current value of `CGO_ENABLED` is 0, and `CC` is `gcc`, set them to 1 and `x86_64-w64-mingw32-gcc`, respectively by typing the following command
 
 ```
+set CC=x86_64-w64-mingw32-gcc
 set CGO_ENABLED=1
 ```
 
@@ -101,26 +102,7 @@ go run main.go
 
 ### Install and Configure the C compiler
 
-In case that it need to compile certain Go modules, for example: the GORM driver for SQLite, and the C compiler has not installed on the machine yet, the following error message would appear
 
-```
-C:\Users\CRCRR YP 3\working\IMS\gik-api>go run main.go
-# runtime/cgo
-cgo: C compiler "gcc" not found: exec: "gcc": executable file not found in %PATH%
-```
-
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e75f3400-f1ec-4671-82a2-02c0d63ff01f)
-
-
-* Follow the steps in this documentation to install MinGW and add the compiler to the `PATH `system environment: 
-
-https://www.linkedin.com/pulse/installing-gcc-compiler-windows-run-c-program-gitbash-david-michael/
-
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/16c02b29-b6b1-4a94-8eaf-bae1a2138f70)
-
-### Open a command prompt and check if gcc is well installed
-
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3acbaf36-3008-42d9-9dda-8f0bc49f0f6a)
 
 ### Launch the back-end part
 
