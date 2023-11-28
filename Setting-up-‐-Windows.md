@@ -129,3 +129,17 @@ npm start
 The terminal should be as follows:
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c)
+
+## Setup hostname and launch an application
+
+* Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts
+(it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission)
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/909cf586-d669-41c3-b4c0-f9ae6bcac2a4)
+
+* Open a web browser, connecting to the front-end by the following address:
+
+```
+http://gik-ims.com:3000
+```
+You will be in the landing page of the application
+
