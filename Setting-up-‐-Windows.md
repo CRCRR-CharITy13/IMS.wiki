@@ -111,7 +111,7 @@ set CGO_ENABLED=1
 
 Run `go env` again, to check if `CGO_ENABLED=1`
 
-### Launch the back-end part
+### 2.2.4 Launch the back-end part
 
 ```
 go run main.go
@@ -119,7 +119,7 @@ go run main.go
 
 *Note: at the first time, the initialization time would be quite long as it needs to download the packages
 
-## Configure and Run the front-end part
+## 2.3. Configure and Run the front-end part
 
 Open another command prompt, type the following commands
 
@@ -139,9 +139,13 @@ The terminal should be as follows:
 
 # 3. Setup hostname and launch an application
 
-* Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts, (it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission). Add the following line to the end of the file 
+## 3.1 Configure the hostname
+
+Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts, (it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission). Add the following line to the end of the file 
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/909cf586-d669-41c3-b4c0-f9ae6bcac2a4)
+
+## 3.2 Open the landing page
 
 * Open a web browser, connecting to the front-end by the following address:
 
