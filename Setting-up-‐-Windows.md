@@ -14,11 +14,15 @@ https://nodejs.org/en/download/
 
 # 2. Get the source code and configuration
 
-## Clone the code repository at Github
+## 2.1 Clone the code repository at Github
 
-## Configure and Run the back-end part
+```
+git clone https://github.com/CRCRR-CharITy13/IMS.git
+```
 
-### Change to the back-end folder
+## 2.2 Configure and Run the back-end part
+
+### 2.2.1 Change to the back-end folder
 
 * Move to the IMS/gik-api folder
 * Change the corresponding HOST field in the IMS/gik-api/.env file
@@ -33,7 +37,19 @@ https://nodejs.org/en/download/
 cd working\IMS\gik-api
 ```
 
-### Environment variables configuration for Go:
+### 2.2.2 Install and Configure the C compiler
+
+Download the Cywin installer (setup-x86-64.exe) from this page: https://www.cygwin.com/install.html
+
+Launch the installer, keep the default step, and make sure to select `mingw64-x86_64gcc-core` to install
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d5c8bf8d-b23b-4d5a-960b-f10717feed6d)
+
+Type the keyword "`system environment variables`" in the Windows search bar, to open the System Properties dialog box which allows editing environment variables, then **add "C:\cywin64\bin to the `Path ` variables**
+
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/7b6fe39c-171a-4679-a7f4-6ed2a49b7e7f)
+
+### 2.2.3 Environment variables configuration for Go:
 
 In the command prompt, type 
 
@@ -96,27 +112,6 @@ set CGO_ENABLED=1
 Run `go env` again, to check if `CGO_ENABLED=1`
 
 ### Launch the back-end part
-```
-go run main.go
-```
-
-### Install and Configure the C compiler
-
-Download the Cywin installer (setup-x86-64.exe) from this page: https://www.cygwin.com/install.html
-
-Launch the installer, keep the default step, and make sure to select `mingw64-x86_64gcc-core` to install
-
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d5c8bf8d-b23b-4d5a-960b-f10717feed6d)
-
-Type the keyword "`system environment variables`" in the Windows search bar, to open the System Properties dialog box which allows editing environment variables, then **add "C:\cywin64\bin to the `Path ` variables**
-
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/7b6fe39c-171a-4679-a7f4-6ed2a49b7e7f)
-
-
-
-
-
-### Launch the back-end part
 
 ```
 go run main.go
@@ -155,3 +150,4 @@ http://gik-ims.com:3000
 ```
 You will be in the landing page of the application
 
+![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b)
