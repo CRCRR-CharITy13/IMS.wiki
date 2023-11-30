@@ -102,14 +102,14 @@ set PKG_CONFIG=pkg-config
 set GOGCCFLAGS=-m64 -fno-caret-diagnostics -Qunused-arguments -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=C:\Users\CRCRRY~1\AppData\Local\Temp\go-build2307931162=/tmp/go-build -gno-record-gcc-switches
 ```
 
-If the current value of `CGO_ENABLED` is 0, and `CC` is `gcc`, set them to 1 and `x86_64-w64-mingw32-gcc`, respectively by typing the following command
+If the current value of and `CC` is `gcc`, and `CGO_ENABLED` is 0, set them _**permanently **_to 1 and `x86_64-w64-mingw32-gcc`, respectively by typing the following commands
 
 ```
-set CC=x86_64-w64-mingw32-gcc
-set CGO_ENABLED=1
+go env -w CC=x86_64-w64-mingw32-gcc
+go env -w CGO_ENABLED=1
 ```
 
-Run `go env` again, to check if `CGO_ENABLED=1`
+Run `go env` again, to check if `CC=x86_64-w64-mingw32-gcc` and `CGO_ENABLED=1`
 
 ### 2.2.4 Launch the back-end part
 
