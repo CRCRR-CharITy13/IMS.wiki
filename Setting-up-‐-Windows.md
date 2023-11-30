@@ -146,7 +146,7 @@ Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\
 
 ## 3.2 Open the landing page
 
-* Open a web browser, connecting to the front-end by the following address:
+Open a web browser, connecting to the front-end by the following address:
 
 ```
 http://gik-ims.com:3000
