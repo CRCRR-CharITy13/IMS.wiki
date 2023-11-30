@@ -1,15 +1,15 @@
 # 1. Install software and libraries
 
-## Install Git for Windows
+## 1.1. Install Git for Windows
 https://git-scm.com/download/win
 
-## Install Visual Studio Code
+## 1.2. Install Visual Studio Code
 https://code.visualstudio.com/
 
-## Install the Go programming language
+## 1.3. Install the Go programming language
 https://go.dev/doc/install
 
-## Install Nodejs
+## 1.4. Install Nodejs
 https://nodejs.org/en/download/
 
 # 2. Get the source code and configuration
@@ -29,7 +29,6 @@ git clone https://github.com/CRCRR-CharITy13/IMS.git
 * Type "`cmd`" in the "_**search box**_" at the left-down corner of the window to launch the terminal prompt
 
 ![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e0a0123e-420d-41e8-8bd8-5ddc9e4f0dba)
-
 
 * Do the following commands
 
