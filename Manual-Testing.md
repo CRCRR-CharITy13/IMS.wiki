@@ -108,6 +108,16 @@ You will be in the landing page of the application
 
 Use the given username and password to access to the application to start testing
 
+## 2.5 After finish testing, close the backend and frontend parts
+
+For each command prompts, type the following key: `Ctrl+C`
+
+The backend and frontend will terminate, with a display as follows:
+
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/a21b34e6-242c-4b9e-ba55-eda8afa6bc79" width=512>
+
+
+
 # 3. API Testing (Backend Integration Testing)
 
 ## * Prerequisite: 
