@@ -45,12 +45,43 @@ The result should be as follows, with the * symbol indicates that we are in the 
 main
 ```
 
-
-
 # 2. User Acceptance Testing (UAT)
 
-2.1. Get 
+2.1. Launch the backend part
 
+Open a command prompt, change to the backend folder
+
+```
+cd IMS\gik-api
+```
+
+Execute this command
+
+```
+go run main.go
+```
+
+2.2. Launch the frontend part
+
+Open a new command prompt, different from the one that is running the backend part, change to the frontend folder
+
+```
+cd IMS\gik-dashboard
+```
+
+Execute this command
+
+```
+npm start
+```
+
+2.3. Connect to the landing page
+
+Open a web browser, for example: Mozzila Firefox, Microsoft Edge, Google Chrome, etc. Go to the following address 
+
+```
+http://gik-ims.com:3000
+``` 
 
 # 3. API Testing (Backend Integration Testing)
 
