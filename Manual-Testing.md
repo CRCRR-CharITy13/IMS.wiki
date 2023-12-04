@@ -61,9 +61,7 @@ Execute this command
 go run main.go
 ```
 
-The terminal should be as follows:
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c" width="512">
 
 
 2.2. Launch the frontend part
@@ -80,6 +78,9 @@ Execute this command
 npm start
 ```
 
+The terminal should be as follows:
+
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c" width="512">
 2.3. Connect to the landing page
 
 Open a web browser, for example: Mozzila Firefox, Microsoft Edge, Google Chrome, etc. Go to the following address 
@@ -87,6 +88,10 @@ Open a web browser, for example: Mozzila Firefox, Microsoft Edge, Google Chrome,
 ```
 http://gik-ims.com:3000
 ``` 
+
+You will be in the landing page of the application
+
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b" width=512>
 
 # 3. API Testing (Backend Integration Testing)
 
