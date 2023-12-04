@@ -108,7 +108,7 @@ You will be in the landing page of the application
 
 Use the given username and password to access to the application to start testing
 
-## 2.5 After finish testing, close the backend and frontend parts
+## 2.5 Finish testing, close the backend and frontend parts
 
 For each command prompts, type the following key: `Ctrl+C`
 
