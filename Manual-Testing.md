@@ -61,6 +61,11 @@ Execute this command
 go run main.go
 ```
 
+The terminal should be as follows:
+
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c" width="512">
+
+
 2.2. Launch the frontend part
 
 Open a new command prompt, different from the one that is running the backend part, change to the frontend folder
