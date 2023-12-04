@@ -28,7 +28,7 @@ git clone https://github.com/CRCRR-CharITy13/IMS.git
 * Change the corresponding HOST field in the IMS/gik-api/.env file
 * Type "`cmd`" in the "_**search box**_" at the left-down corner of the window to launch the terminal prompt
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e0a0123e-420d-41e8-8bd8-5ddc9e4f0dba" width=512>
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e0a0123e-420d-41e8-8bd8-5ddc9e4f0dba" width=256>
 
 * Type the following command
 
