@@ -71,7 +71,7 @@ go run main.go
 
 The command prompt should be as follows:
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/18d2ea9a-335a-4e91-9009-bf65c38df9c9" width=512>
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/18d2ea9a-335a-4e91-9009-bf65c38df9c9" width="512">
 
 
 ## 2.2. Launch the frontend part
@@ -102,7 +102,7 @@ http://gik-ims.com:3000
 
 You will be in the landing page of the application
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b" width=512>
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b" width="512">
 
 ## 2.4. Access to the application and start testing
 
@@ -114,7 +114,7 @@ For each command prompts, type the following key: `Ctrl+C`
 
 The backend and frontend will terminate, with a display as follows:
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/a21b34e6-242c-4b9e-ba55-eda8afa6bc79" width=512>
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/a21b34e6-242c-4b9e-ba55-eda8afa6bc79" width="512">
 
 
 
@@ -131,10 +131,10 @@ https://www.postman.com/
 
 ***Note:** For simplification, we download and install **Postman Desktop App**, and use the lightweight API client, without the need of creating **a free account**
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d0693192-27e3-4d03-93d8-1b9fed7979c0" width=256>
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d0693192-27e3-4d03-93d8-1b9fed7979c0" width="256">
 
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/2cd5c77e-c939-4be2-bb34-9e71a204166b" width=512>
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/2cd5c77e-c939-4be2-bb34-9e71a204166b" width="512">
 
 ## 3.2. Common Steps for Every APIs
 
