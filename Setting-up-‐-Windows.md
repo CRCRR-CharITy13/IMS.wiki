@@ -118,6 +118,11 @@ go run main.go
 
 *Note: at the first time, the initialization time would be quite long as it needs to download the packages
 
+The command prompt should be as follows:
+
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/18d2ea9a-335a-4e91-9009-bf65c38df9c9" width=256>
+
+
 ## 2.3. Configure and Run the front-end part
 
 Open another command prompt, type the following commands
@@ -134,7 +139,7 @@ npm start
 
 The terminal should be as follows:
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c)
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c" width=512>
 
 # 3. Setup hostname and launch an application
 
@@ -142,7 +147,7 @@ The terminal should be as follows:
 
 Launch Notepad as an administrator, then open: C:\Windows\systems32\drivers\etc\hosts, (it is a hidden file, type directly the absolute path above to open it with Notepad, under the administrator permission). Add the following line to the end of the file 
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/909cf586-d669-41c3-b4c0-f9ae6bcac2a4)
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/909cf586-d669-41c3-b4c0-f9ae6bcac2a4" width=512>
 
 ## 3.2 Open the landing page
 
@@ -153,4 +158,4 @@ http://gik-ims.com:3000
 ```
 You will be in the landing page of the application
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b)
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b" width=512>
