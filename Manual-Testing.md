@@ -60,7 +60,7 @@ The perform the `git checkout` command as above to switch to another branch
 Open a command prompt, change to the backend folder
 
 ```
-cd IMS\gik-api
+cd working\IMS\gik-api
 ```
 
 Execute this command
@@ -79,7 +79,7 @@ The command prompt should be as follows:
 Open a new command prompt, different from the one that is running the backend part, change to the frontend folder
 
 ```
-cd IMS\gik-dashboard
+cd working\IMS\gik-dashboard
 ```
 
 Execute this command
