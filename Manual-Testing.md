@@ -61,7 +61,9 @@ Execute this command
 go run main.go
 ```
 
+The command prompt should be as follows:
 
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/18d2ea9a-335a-4e91-9009-bf65c38df9c9" width=512>
 
 
 2.2. Launch the frontend part
