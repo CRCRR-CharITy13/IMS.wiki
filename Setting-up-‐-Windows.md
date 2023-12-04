@@ -46,7 +46,7 @@ Launch the installer, keep the default step, and make sure to select `mingw64-x8
 
 Type the keyword "`system environment variables`" in the Windows search bar, to open the System Properties dialog box which allows editing environment variables, then **add "C:\cywin64\bin to the `Path ` variables**
 
-![image](https://github.com/CRCRR-CharITy13/IMS/assets/21689940/7b6fe39c-171a-4679-a7f4-6ed2a49b7e7f)
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/7b6fe39c-171a-4679-a7f4-6ed2a49b7e7f" width=256>
 
 ### 2.2.3 Environment variables configuration for Go:
 
