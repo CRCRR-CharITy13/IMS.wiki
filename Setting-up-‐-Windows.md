@@ -30,7 +30,7 @@ git clone https://github.com/CRCRR-CharITy13/IMS.git
 
 <img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/e0a0123e-420d-41e8-8bd8-5ddc9e4f0dba" width=512>
 
-* Do the following commands
+* Type the following command
 
 ```
 cd working\IMS\gik-api
