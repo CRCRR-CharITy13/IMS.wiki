@@ -14,7 +14,7 @@ _***Assumption:**_
 
 * Open the command prompt
 
-<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/de855f27-956a-453a-9522-2bed68ef11a4" width="256">
+<img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/de855f27-956a-453a-9522-2bed68ef11a4" width=256>
 
 * Change to the directory of the application, assuming that it is `working\IMS`
 
