@@ -47,7 +47,7 @@ main
 
 # 2. User Acceptance Testing (UAT)
 
-2.1. Launch the backend part
+## 2.1. Launch the backend part
 
 Open a command prompt, change to the backend folder
 
@@ -66,7 +66,7 @@ The command prompt should be as follows:
 <img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/18d2ea9a-335a-4e91-9009-bf65c38df9c9" width=512>
 
 
-2.2. Launch the frontend part
+## 2.2. Launch the frontend part
 
 Open a new command prompt, different from the one that is running the backend part, change to the frontend folder
 
@@ -83,7 +83,8 @@ npm start
 The terminal should be as follows:
 
 <img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/3fa1cf0d-7b90-4bef-90c5-0d97605f6c7c" width="512">
-2.3. Connect to the landing page
+
+## 2.3. Connect to the landing page
 
 Open a web browser, for example: Mozzila Firefox, Microsoft Edge, Google Chrome, etc. Go to the following address 
 
@@ -94,6 +95,10 @@ http://gik-ims.com:3000
 You will be in the landing page of the application
 
 <img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/bb4fd2c8-6acb-45b5-80a1-2f0927e82a6b" width=512>
+
+## 2.4. Access to the application and start testing
+
+Use the given username and password to access to the application to start testing
 
 # 3. API Testing (Backend Integration Testing)
 
