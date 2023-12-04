@@ -45,6 +45,14 @@ The result should be as follows, with the * symbol indicates that we are in the 
 main
 ```
 
+*** Note:** During the test, there should be several updates to the database. If you want to switch to another code branch, to perform other tests, you can use the following git command to reset the current branch to the beginning:
+
+```
+git reset --hard HEAD
+```
+
+The perform the `git checkout` command as above to switch to another branch
+
 # 2. User Acceptance Testing (UAT)
 
 ## 2.1. Launch the backend part
