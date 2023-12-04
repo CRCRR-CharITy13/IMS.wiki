@@ -102,6 +102,10 @@ Use the given username and password to access to the application to start testin
 
 # 3. API Testing (Backend Integration Testing)
 
+## * Prerequisite: 
+
+The backend part must be launched, see Section 2.1 for more detail
+
 ## 3.1. Software
 We use Postman, an API platform for building and using APIs
 
@@ -110,6 +114,7 @@ https://www.postman.com/
 ***Note:** For simplification, we download and install **Postman Desktop App**, and use the lightweight API client, without the need of creating **a free account**
 
 <img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/d0693192-27e3-4d03-93d8-1b9fed7979c0" width=256>
+
 
 <img src="https://github.com/CRCRR-CharITy13/IMS/assets/21689940/2cd5c77e-c939-4be2-bb34-9e71a204166b" width=512>
 
