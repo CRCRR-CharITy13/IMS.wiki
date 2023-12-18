@@ -49,9 +49,9 @@ The base URL for these 4 CRUD API requests is:
 * Request:
     * URL Parameter: {id} (number, required): The ID of the donor to update.
     * name (string): The updated name of the donor.
-    * phone (number): The updated phone of the donor.
+    * phone (string): The updated phone of the donor.
     * email (string): The updated email of the donor.
-    * address(number): The updated address of the donor.
+    * address(string): The updated address of the donor.
 
 * Response:
     * Success (200 OK): { data: json{updated name, updated phone, updated email, updated address} }
