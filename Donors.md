@@ -48,9 +48,11 @@ The base URL for these 4 CRUD API requests is:
 * Endpoint: PATCH /donor/update/{id}
 * Request:
     * URL Parameter: {id} (number, required): The ID of the donor to update.
-    * name (string, optional): The updated name of the product.
-    * price (number, optional): The updated price of the product.
-    * description (string, optional): The updated description of the product.
+    * name (string): The updated name of the donor.
+    * phone (number): The updated phone of the donor.
+    * email (string): The updated email of the donor.
+    * address(number): The updated address of the donor.
+
 * Response:
     * Success (200 OK): { data: json{updated name, updated phone, updated email, updated address} }
     * Error (400 Invalid donor): { "error": "Invalid donor" }
