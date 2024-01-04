@@ -6,15 +6,28 @@ https://drive.google.com/file/d/1O7BPt3ikyjyAIIMAX8D9LmMTRKJUCGeU/view?usp=shari
 (Many thanks to Le Minh Dung (https://www.linkedin.com/in/le-minh-dung-61005921/) for his mentorship on AWS deployment)
 
 # Deployment on an AWS EC2
+
+Login the instance with the private key
+
 1. Install git
 
-```sudo yum update -y```
+```
+sudo yum update -y
+sudo yum install -y git
+```
 
 2. Install Golang
 
 ```sudo yum update -y```
 
 ```sudo yum install -y golang```
+
+* Run the backend. In case there is the conflict between the versions of the packages, it can be solved by deleting the current go.mod and go.sum and update the requirements again by:
+
+```
+go mod init GIK_Web
+go mod tidy
+```
 
 1. Install node.js
 https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html
