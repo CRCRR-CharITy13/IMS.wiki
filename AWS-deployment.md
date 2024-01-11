@@ -36,10 +36,16 @@ and run
 
 ## 4. Install node.js
 
-Following the instructions from:
+Follow the instructions at:
 
 https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html
 
 ## 5. Install dependency of the front-end module
 
 ```npm install```
+
+## 6. Install Docker
+
+Follow the instructions at:
+
+https://docs.aws.amazon.com/AmazonECS/latest/developerguide/create-container-image.html
